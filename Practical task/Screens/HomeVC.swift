@@ -39,19 +39,6 @@ class HomeVC: UIViewController {
     }
     @IBAction func btnOpenBottomSheet(_ sender: UIButton) {
         let currentCaption = postData?.caption ?? ""
-//
-//        let bottomSheet = EditCaptionBottomSheet(currentCaption: currentCaption)
-//        bottomSheet.onCaptionSaved = { newCaption in
-//            print("Updated caption:", newCaption)
-//        }
-//
-//        if let sheet = bottomSheet.sheetPresentationController {
-//            sheet.detents = [.medium(), .large()]
-//            sheet.prefersGrabberVisible = true
-//            sheet.preferredCornerRadius = 20
-//        }
-//
-//        present(bottomSheet, animated: true)
         
         let storyboard = UIStoryboard(name: "Main", bundle: nil)
         guard let vc = storyboard.instantiateViewController(withIdentifier: "EditCaptionVC") as? EditCaptionVC else { return }

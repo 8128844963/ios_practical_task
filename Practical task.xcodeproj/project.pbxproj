@@ -21,7 +21,6 @@
 		C42C270C2E93C40D004202D3 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42C270B2E93C40D004202D3 /* Constants.swift */; };
 		C42C270E2E93C706004202D3 /* MockAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42C270D2E93C706004202D3 /* MockAPI.swift */; };
 		C42C27102E93C721004202D3 /* sample_post.json in Resources */ = {isa = PBXBuildFile; fileRef = C42C270F2E93C721004202D3 /* sample_post.json */; };
-		C42C27122E93C812004202D3 /* EditCaptionBottomSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42C27112E93C812004202D3 /* EditCaptionBottomSheet.swift */; };
 		C42C27142E93D3E8004202D3 /* EditCaptionVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42C27132E93D3E8004202D3 /* EditCaptionVC.swift */; };
 /* End PBXBuildFile section */
 
@@ -37,7 +36,6 @@
 		C42C270B2E93C40D004202D3 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		C42C270D2E93C706004202D3 /* MockAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAPI.swift; sourceTree = "<group>"; };
 		C42C270F2E93C721004202D3 /* sample_post.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_post.json; sourceTree = "<group>"; };
-		C42C27112E93C812004202D3 /* EditCaptionBottomSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditCaptionBottomSheet.swift; sourceTree = "<group>"; };
 		C42C27132E93D3E8004202D3 /* EditCaptionVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditCaptionVC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -101,7 +99,6 @@
 			isa = PBXGroup;
 			children = (
 				C42C27082E93BE41004202D3 /* HomeVC.swift */,
-				C42C27112E93C812004202D3 /* EditCaptionBottomSheet.swift */,
 				C42C27132E93D3E8004202D3 /* EditCaptionVC.swift */,
 			);
 			path = Screens;
@@ -202,7 +199,6 @@
 				C42C27002E93BD66004202D3 /* AppDelegate.swift in Sources */,
 				C42C27092E93BE41004202D3 /* HomeVC.swift in Sources */,
 				C42C27012E93BD66004202D3 /* SceneDelegate.swift in Sources */,
-				C42C27122E93C812004202D3 /* EditCaptionBottomSheet.swift in Sources */,
 				C42C270E2E93C706004202D3 /* MockAPI.swift in Sources */,
 				C42C270C2E93C40D004202D3 /* Constants.swift in Sources */,
 				C42C27142E93D3E8004202D3 /* EditCaptionVC.swift in Sources */,

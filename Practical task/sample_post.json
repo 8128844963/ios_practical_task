@@ -1,0 +1,1100 @@
+{
+  "_id": "68d14fa7b4a8ddec3e9897d7",
+  "thumbnailURL": "lisabegeyexprealtycom-1758547866565.png",
+  "scene": "https://d3gs1ydky5wtyk.cloudfront.net/posts/lisabegeyexprealtycom-1758547866565.scene",
+  "post_data_id": "68d14f970b59a57792310f08",
+  "blog_id": "",
+  "domain_id": "6837f12e89e6dab1ab759ede",
+  "brand_template_id": "6837f2aeee57b15afb9e14cc",
+  "placeholders": [
+    {
+      "name": "Median Sales Price YoY Icon",
+      "id": 11536610,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Image",
+      "value": "https://d3gs1ydky5wtyk.cloudfront.net/general_assets/arrow-down.svg",
+      "element_type": "post",
+      "mapping": "median_sale_price_yoy_icon"
+    },
+    {
+      "name": "Property Type",
+      "id": 59771098,
+      "replace": "Yes",
+      "selected": true,
+      "type": "Text",
+      "value": "All Residential",
+      "element_type": "post",
+      "mapping": "property_type"
+    },
+    {
+      "name": "City-State",
+      "id": 83886209,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "San Diego, CA",
+      "element_type": "post",
+      "mapping": "City-State"
+    },
+    {
+      "name": "Home Sales YoY Icon",
+      "id": 146801735,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Image",
+      "value": "https://d3gs1ydky5wtyk.cloudfront.net/general_assets/arrow-down.svg",
+      "element_type": "post",
+      "mapping": "homes_sold_yoy_icon"
+    },
+    {
+      "name": "Active Listings",
+      "id": 398459946,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "1028",
+      "element_type": "post",
+      "mapping": "new_listings"
+    },
+    {
+      "name": "Active Listings Icon",
+      "id": 462424294,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Image",
+      "value": "https://d3gs1ydky5wtyk.cloudfront.net/general_assets/arrow-down.svg",
+      "element_type": "post",
+      "mapping": "new_listings_yoy_icon"
+    },
+    {
+      "name": "Active Listings YoY",
+      "id": 487588796,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "-6.97%",
+      "element_type": "post",
+      "mapping": "new_listings_yoy"
+    },
+    {
+      "name": "Median Days On Market",
+      "id": 504367317,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "39",
+      "element_type": "post",
+      "mapping": "median_dom"
+    },
+    {
+      "name": "Median Sales Price",
+      "id": 804257914,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "$ 960.00 K",
+      "element_type": "post",
+      "mapping": "median_sale_price"
+    },
+    {
+      "name": "Home Sales YoY",
+      "id": 805307456,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "-5.29%",
+      "element_type": "post",
+      "mapping": "homes_sold_yoy"
+    },
+    {
+      "name": "Month-Year",
+      "id": 1306526245,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "August, 2025",
+      "element_type": "post",
+      "mapping": "Month-Year"
+    },
+    {
+      "name": "Home Sales",
+      "id": 1364198461,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "860",
+      "element_type": "post",
+      "mapping": "homes_sold"
+    },
+    {
+      "name": "Median Sales Price YoY",
+      "id": 1516241267,
+      "replace": "Yes",
+      "selected": false,
+      "type": "Text",
+      "value": "-1.49%",
+      "element_type": "post",
+      "mapping": "median_sale_price_yoy"
+    },
+    {
+      "name": "Background",
+      "id": 1638924377,
+      "replace": "No",
+      "type": "Image"
+    }
+  ],
+  "domain_url": "lisabegey.exprealty.com",
+  "blog_url": "",
+  "rejig_recommendation": false,
+  "user_generated": true,
+  "post_type": "facebook",
+  "post_template_type": "Market Trends",
+  "caption": "🌟 San Diego Real Estate Market Update – August 2025 🌟<br/><br/>🏡 Here's what you need to know about the current market trends in San Diego:<br/><br/>* **Stable Sale Prices**: The median sale price is holding steady at $960,000, with a slight MoM increase of 3%. However, there's a small YoY decrease of 1.5%, indicating a balanced market where sellers can still achieve favorable returns while buyers find opportunities for negotiation. 📊<br/><br/>* **Decreasing List Prices**: The median list price has decreased to $925,000, down 2.6% MoM and 3.6% YoY. This trend suggests that sellers are adjusting expectations, potentially creating more room for buyers to find deals. 🏷️<br/><br/>* **Inventory Insights**: Inventory has increased by 18.7% YoY, now at 2,416 homes. This rise in available homes provides buyers with more options, while sellers face increased competition, emphasizing the need for strategic pricing and marketing. 🏠<br/><br/>* **Market Dynamics**: Homes are spending an average of 39 days on the market, up 16 days YoY. This extended time suggests a shift towards a more balanced market, where buyers have more time to make informed decisions. ⏳<br/><br/>* **Competitive Edge**: Only 25.9% of homes are selling above list price, a decrease of 12.6% YoY. Sellers need to focus on standout features and competitive pricing to attract buyers in this evolving market. 🔍<br/><br/>Whether you're buying or selling, understanding these trends can help you navigate the San Diego real estate market effectively. Let's connect to discuss how these insights can impact your real estate goals!<br/><br/>[Data Source: Redfin]",
+  "appendCaption": null,
+  "captionLink": null,
+  "hashtags": "#SanDiegoRealEstate #MarketUpdate #RealEstateTrends",
+  "quote": null,
+  "content_source": "Market Updates",
+  "brand_logo": "logocrop-logo-12061596-1748496750981.png",
+  "brand_title": "",
+  "created_date": 1758547878824,
+  "ISO_created_date": "2025-09-22T13:31:18.828Z",
+  "actual_date": 1758547878828,
+  "prompt_history_id": "68d14f820b59a57792310f07",
+  "secondry_prompt_id": null,
+  "overLappedTextPlaceholder": 1,
+  "alternatives": {
+    "hashtags": [
+      "#SanDiegoRealEstate",
+      "#MarketUpdate",
+      "#RealEstateTrends",
+      "#HomeBuying",
+      "#SellingTips",
+      "#RealEstateInvesting",
+      "#PropertyMarket",
+      "#CaliforniaHomes",
+      "#HousingInventory",
+      "#RealEstateInsights"
+    ]
+  },
+  "post_data": {
+    "_id": "68d14f970b59a57792310f08",
+    "topics": "San Diego - CA - August -  2025",
+    "hashtags": "SanDiegoRealEstate MarketUpdate RealEstateTrends",
+    "short_description": "Explore the latest trends in San Diego's real estate market for August 2025. Discover key insights that affect both buyers and sellers, from stable sale prices to increased inventory. Stay informed and make strategic decisions in this dynamic market.",
+    "caption": "🌟 San Diego Real Estate Market Update – August 2025 🌟\n\n🏡 Here's what you need to know about the current market trends in San Diego:\n\n* **Stable Sale Prices**: The median sale price is holding steady at $960,000, with a slight MoM increase of 3%. However, there's a small YoY decrease of 1.5%, indicating a balanced market where sellers can still achieve favorable returns while buyers find opportunities for negotiation. 📊\n\n* **Decreasing List Prices**: The median list price has decreased to $925,000, down 2.6% MoM and 3.6% YoY. This trend suggests that sellers are adjusting expectations, potentially creating more room for buyers to find deals. 🏷️\n\n* **Inventory Insights**: Inventory has increased by 18.7% YoY, now at 2,416 homes. This rise in available homes provides buyers with more options, while sellers face increased competition, emphasizing the need for strategic pricing and marketing. 🏠\n\n* **Market Dynamics**: Homes are spending an average of 39 days on the market, up 16 days YoY. This extended time suggests a shift towards a more balanced market, where buyers have more time to make informed decisions. ⏳\n\n* **Competitive Edge**: Only 25.9% of homes are selling above list price, a decrease of 12.6% YoY. Sellers need to focus on standout features and competitive pricing to attract buyers in this evolving market. 🔍\n\nWhether you're buying or selling, understanding these trends can help you navigate the San Diego real estate market effectively. Let's connect to discuss how these insights can impact your real estate goals!\n\n[Data Source: Redfin]",
+    "title": "San Diego - CA - August -  2025",
+    "post_type": "Market Trends",
+    "content_source": "Market Updates",
+    "domain_id": "6837f12e89e6dab1ab759ede",
+    "user_id": "6837f0b70c0bf2661190161b",
+    "prompt_type": "fetch_marketdata_post_data",
+    "reference_prompt_history": "68d14f820b59a57792310f07",
+    "platform": "facebook",
+    "post": {
+      "caption": "🌟 San Diego Real Estate Market Update – August 2025 🌟\n\n🏡 Here's what you need to know about the current market trends in San Diego:\n\n* **Stable Sale Prices**: The median sale price is holding steady at $960,000, with a slight MoM increase of 3%. However, there's a small YoY decrease of 1.5%, indicating a balanced market where sellers can still achieve favorable returns while buyers find opportunities for negotiation. 📊\n\n* **Decreasing List Prices**: The median list price has decreased to $925,000, down 2.6% MoM and 3.6% YoY. This trend suggests that sellers are adjusting expectations, potentially creating more room for buyers to find deals. 🏷️\n\n* **Inventory Insights**: Inventory has increased by 18.7% YoY, now at 2,416 homes. This rise in available homes provides buyers with more options, while sellers face increased competition, emphasizing the need for strategic pricing and marketing. 🏠\n\n* **Market Dynamics**: Homes are spending an average of 39 days on the market, up 16 days YoY. This extended time suggests a shift towards a more balanced market, where buyers have more time to make informed decisions. ⏳\n\n* **Competitive Edge**: Only 25.9% of homes are selling above list price, a decrease of 12.6% YoY. Sellers need to focus on standout features and competitive pricing to attract buyers in this evolving market. 🔍\n\nWhether you're buying or selling, understanding these trends can help you navigate the San Diego real estate market effectively. Let's connect to discuss how these insights can impact your real estate goals!\n\n[Data Source: Redfin]",
+      "description": "Explore the latest trends in San Diego's real estate market for August 2025. Discover key insights that affect both buyers and sellers, from stable sale prices to increased inventory. Stay informed and make strategic decisions in this dynamic market.",
+      "hashtags": "SanDiegoRealEstate MarketUpdate RealEstateTrends"
+    },
+    "created_at": "2025-09-22T13:30:57.966Z",
+    "updated_at": "2025-09-22T13:30:57.966Z",
+    "status": 1,
+    "is_processing": true,
+    "is_processed": true,
+    "group_name": "Market Updates",
+    "throttle_update": {
+      "feature_key": "create_from_marketdata",
+      "date": "22/09/2025",
+      "slot": "slot-1"
+    }
+  },
+  "brand_template": [
+    {
+      "_id": "6837f2aeee57b15afb9e14cc",
+      "thumbnailURL": "lisabegeyexprealtycom-1748497069791.png",
+      "scene": "https://d3gs1ydky5wtyk.cloudfront.net/brand_templates/lisabegeyexprealtycom-1748497069791.scene",
+      "label": "Brand templates",
+      "domain_url": "lisabegey.exprealty.com",
+      "type": "Facebook Post - Square",
+      "template_id": "6673b8146fd1dca3988567dc",
+      "placeholders": [
+        {
+          "name": "Median Sales Price YoY Icon",
+          "id": 11536610,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Image"
+        },
+        {
+          "name": "Property Type",
+          "id": 59771098,
+          "replace": "Yes",
+          "selected": true,
+          "type": "Text"
+        },
+        {
+          "name": "City-State",
+          "id": 83886209,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Home Sales YoY Icon",
+          "id": 146801735,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Image"
+        },
+        {
+          "name": "Active Listings",
+          "id": 398459946,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Active Listings Icon",
+          "id": 462424294,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Image"
+        },
+        {
+          "name": "Active Listings YoY",
+          "id": 487588796,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Median Days On Market",
+          "id": 504367317,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Median Sales Price",
+          "id": 804257914,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Home Sales YoY",
+          "id": 805307456,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Month-Year",
+          "id": 1306526245,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Home Sales",
+          "id": 1364198461,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Median Sales Price YoY",
+          "id": 1516241267,
+          "replace": "Yes",
+          "selected": false,
+          "type": "Text"
+        },
+        {
+          "name": "Background",
+          "id": 1638924377,
+          "replace": "No",
+          "type": "Image"
+        }
+      ],
+      "mapping_data": [
+        {
+          "name": "Text",
+          "id": 11535057,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 18874835,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 41944140,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 59771098,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-3",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 83886209,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-3",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 239077578,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 398459946,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "679769e99784d3323ccc4db4",
+            "value": "primary",
+            "label": "Primary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 423625288,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-3",
+          "font_mapping": {
+            "_id": "679769e99784d3323ccc4db4",
+            "value": "primary",
+            "label": "Primary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 487588796,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 504367317,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "679769e99784d3323ccc4db4",
+            "value": "primary",
+            "label": "Primary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 660602946,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 804257914,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "679769e99784d3323ccc4db4",
+            "value": "primary",
+            "label": "Primary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 805307456,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 871367753,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 1249903520,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 1306526245,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-4",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 1364198461,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#ffffff",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "679769e99784d3323ccc4db4",
+            "value": "primary",
+            "label": "Primary"
+          }
+        },
+        {
+          "name": "Text",
+          "id": 1516241267,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#1b3150",
+          "color_role": "font-color-1",
+          "font_mapping": {
+            "_id": "67976a139784d3323ccc4db5",
+            "value": "secondary",
+            "label": "Secondary"
+          }
+        },
+        {
+          "name": "Rectangle",
+          "id": 59770068,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#ffffff",
+          "color_role": "onColor3"
+        },
+        {
+          "name": "footer",
+          "id": 114297057,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#ffffff",
+          "color_role": "color2-logo"
+        },
+        {
+          "name": "mainbg",
+          "id": 136317150,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "Rectangle",
+          "id": 179307040,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#27a3d8",
+          "color_role": "color1"
+        },
+        {
+          "name": "Rectangle",
+          "id": 281018702,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#27a3d8",
+          "color_role": "color1"
+        },
+        {
+          "name": "Rectangle",
+          "id": 962593344,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#dfad3c",
+          "color_role": "color4"
+        },
+        {
+          "name": "Rectangle",
+          "id": 1136656937,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "Rectangle",
+          "id": 1384121399,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#27a3d8",
+          "color_role": "color1"
+        },
+        {
+          "name": "Rectangle",
+          "id": 1474298911,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#27a3d8",
+          "color_role": "color1"
+        },
+        {
+          "name": "",
+          "id": 78643765,
+          "shape": "//ly.img.ubq/page",
+          "isShape": false,
+          "shape_name": "page",
+          "fill_color": "#ffffff",
+          "color_role": {
+            "_id": "651c03fbd9b5b2a5d48ec162",
+            "color_role": "color2",
+            "label": "Main BG"
+          }
+        },
+        {
+          "name": "",
+          "id": 333449439,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "",
+          "id": 454035713,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "Path",
+          "id": 513803316,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 762317021,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "Path",
+          "id": 895486208,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 1124075784,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "Path",
+          "id": 1193279519,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 1314914620,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "Path",
+          "id": 1402995780,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 1477445835,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "",
+          "id": 1481640183,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#1b3150",
+          "color_role": "color3"
+        },
+        {
+          "name": "Path",
+          "id": 1533018667,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#dfad3c",
+          "color_role": "color4"
+        },
+        {
+          "name": "Path",
+          "id": 1631584804,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#dfad3c",
+          "color_role": "color4"
+        },
+        {
+          "name": "Path",
+          "id": 1934622736,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "Path",
+          "id": 2421163074,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "Path",
+          "id": 2425356642,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 3501196627,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#ffffff",
+          "color_role": "color2"
+        },
+        {
+          "name": "",
+          "id": 4196822,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#000000",
+          "color_role": "color2-logo"
+        },
+        {
+          "name": "",
+          "id": 978321488,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#d0993e",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 2328887317,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#eeeeee",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 2388656185,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isGradient": true,
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#FFFFFF",
+          "stop": 0.13306452333927155,
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 2388656185,
+          "shape": "//ly.img.ubq/shapes/rect",
+          "isGradient": true,
+          "isShape": true,
+          "shape_name": "rect",
+          "fill_color": "#d0993e",
+          "stop": 1,
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 78643765,
+          "shape": "//ly.img.ubq/page",
+          "isShape": false,
+          "shape_name": "page",
+          "fill_color": "#ffffff",
+          "color_role": {
+            "_id": "651c03fbd9b5b2a5d48ec162",
+            "color_role": "color2",
+            "label": "Main BG"
+          }
+        },
+        {
+          "name": "",
+          "id": 191889457,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#eeeeee",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          },
+          "font_mapping": ""
+        },
+        {
+          "name": "",
+          "id": 766509103,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#d0993e",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 1005584470,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#d0993e",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 1901068334,
+          "shape": "//ly.img.ubq/vector_path",
+          "isShape": false,
+          "shape_name": "vector_path",
+          "fill_color": "#d0993e",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 425721938,
+          "shape": "//ly.img.ubq/shapes/ellipse",
+          "isShape": true,
+          "shape_name": "ellipse",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 425721938,
+          "shape": "//ly.img.ubq/shapes/ellipse",
+          "isShape": true,
+          "strokeIsEnabled": true,
+          "shape_name": "ellipse",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 2740977728,
+          "shape": "//ly.img.ubq/shapes/ellipse",
+          "isShape": true,
+          "shape_name": "ellipse",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 2740977728,
+          "shape": "//ly.img.ubq/shapes/ellipse",
+          "isShape": true,
+          "strokeIsEnabled": true,
+          "shape_name": "ellipse",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 5245416,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#000000",
+          "color_role": "noColor",
+          "font_mapping": {
+            "_id": "679769cf9784d3323ccc4db3",
+            "value": "",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 4197065,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#000000",
+          "color_role": "noColor",
+          "font_mapping": {
+            "_id": "679769cf9784d3323ccc4db3",
+            "value": "",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 1638924377,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          },
+          "font_mapping": {
+            "_id": "679769cf9784d3323ccc4db3",
+            "value": "",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 3659530270,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          },
+          "font_mapping": {
+            "_id": "679769cf9784d3323ccc4db3",
+            "value": "",
+            "label": "No Change"
+          }
+        },
+        {
+          "name": "",
+          "id": 3981443115,
+          "shape": "//ly.img.ubq/text",
+          "isShape": false,
+          "shape_name": "text",
+          "fill_color": "#000000",
+          "color_role": {
+            "_id": "65bb459d96b6882f8c2e210e",
+            "color_role": "noColor",
+            "label": "No Change"
+          },
+          "font_mapping": {
+            "_id": "679769cf9784d3323ccc4db3",
+            "value": "",
+            "label": "No Change"
+          }
+        }
+      ],
+      "created_date": 1748497070449,
+      "scene_pages": 1,
+      "overLappedTextPlaceholder": 1,
+      "coloring_applied": true,
+      "domain_id": "6837f12e89e6dab1ab759ede",
+      "template_style": "Market Trends",
+      "social_type": ["facebook", "instagram", "linkedin", "gmb"],
+      "has_footer": true,
+      "footer_label": "Lisa-Begey-The-Curtis-Johnson-Team-Footer",
+      "status": true
+    }
+  ]
+}
